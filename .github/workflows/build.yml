@@ -9,10 +9,10 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - run: unzip -q GlobTech.zip
+      - run: unzip -q GlobTech_Pro.zip
       - run: bash gradlew testDemoDebugUnitTest assembleDemoDebug
-        working-directory: GlobTech/android
+        working-directory: GlobTech_Pro/android
       - uses: actions/upload-artifact@v4
         with:
-          name: GlobTech-apk
-          path: GlobTech/android/app/build/outputs/apk/demo/debug/*.apk
+          name: GlobTech_Pro-apk
+          path: GlobTech_Pro/android/app/build/outputs/apk/demo/debug/*.apk
